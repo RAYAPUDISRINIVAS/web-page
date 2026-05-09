@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .slider {
+            position: relative;
+            width: 500px;
+            height: 400px;
+            overflow: hidden;
+        }
+
+        .slide {
+            display: none;
+            width: 100%;
+            height: 100%;
+        }
+
+        .active {
+            display: block;
+        }
+
+        .btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.5);
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        .prev { left: 10px; }
+        .next { right: 10px; }
+    </style>
+</head>
+
+<body>
+    <h1>📱 Smartphone Comparison 2026</h1>
+    <p><em>Compare the latest flagship phones side by side</em></p>
+    <hr>
+
+    <!-- Samsung -->
+    <h2>1. Samsung Galaxy S26 Ultra</h2>
+
+    <div class="slider">
+        <img class="slide active samsung" src="https://www.geeky-gadgets.com/wp-content/uploads/2025/07/samsung-galaxy-s26-ultra-redesign-display_optimized.jpg" width="500" height="400">
+        <img class="slide samsung" src="https://www.geeky-gadgets.com/wp-content/uploads/2025/09/samsung-galaxy-s26-ultra-exynos-2600_optimized.jpg" width="500" height="400">
+        <img class="slide samsung" src="https://www.geeky-gadgets.com/wp-content/uploads/2025/12/samsung-galaxy-s26-ultra-top-features_optimized.jpg" width="500" height="400">
+
+        <button class="btn prev" onclick="moveSlide(-1,'samsung')">❮</button>
+        <button class="btn next" onclick="moveSlide(1,'samsung')">❯</button>
+    </div>
+
+    <p>
+        The <strong>Samsung Galaxy S26 Ultra</strong> is the <em>flagship smartphone</em> 
+        of 2026, featuring a stunning <mark>6.9-inch Dynamic AMOLED</mark> display with 
+        <abbr title="Quad High Definition Plus">QHD+</abbr> resolution.
+    </p>
+
+    <h3>Key Specifications</h3>
+    <pre>    Display     :   6.9" Dynamic AMOLED 2X
+    Processor   :   Snapdragon 8 Gen 5
+    RAM         :   16 GB
+    Storage     :   256GB / 512GB / 1TB
+    Camera      :   200MP + 50MP + 12MP + 10MP
+    Battery     :   6000 mAh
+    OS          :   Android 16
+    </pre>
+
+    <h3>Pricing</h3>
+    <p>
+        <del>₹1,49,999</del> &nbsp; 
+        <strong><ins>₹1,29,999</ins></strong> 
+        <sup><small style="color: red;">13% OFF</small></sup>
+    </p>
+
+    <h3>Customer Review</h3>
+    <blockquote>
+        <q>Best phone I've ever used! The camera is absolutely incredible.</q>
+        <br><small>— Rahul M., <em>Verified Buyer</em> ⭐⭐⭐⭐⭐</small>
+    </blockquote>
+
+    <p>
+        <b>Pros:</b> <mark>Best camera</mark>, Amazing display, S-Pen support<br>
+        <b>Cons:</b> Heavy (<small>232g</small>), Expensive
+    </p>
+
+    <hr>
+
+    <!-- iPhone -->
+    <h2>2. iPhone 18 Pro Max</h2>
+
+    <div class="slider">
+        <img class="slide active iphone" src="https://9to9trends.com/wp-content/uploads/2025/11/iphone-18-pro-max-1024x576.jpg" width="500" height="400">
+        <img class="slide iphone" src="https://tse4.mm.bing.net/th/id/OIP.ut8zpkxVTNsnkIydUr9U8wHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"width="500" height="400">
+        <img class="slide iphone" src="https://tse3.mm.bing.net/th/id/OIP.GnFq8eBFk5si2-58AE6HiQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" width="500" height="400">
+
+        <button class="btn prev" onclick="moveSlide(-1,'iphone')">❮</button>
+        <button class="btn next" onclick="moveSlide(1,'iphone')">❯</button>
+    </div>
+
+    <p>
+        The <strong>iPhone 18 Pro Max</strong> delivers <em>unmatched performance</em> 
+        with Apple's revolutionary <mark>A20 Bionic chip</mark> and an all-new 
+        <abbr title="Organic Light Emitting Diode">OLED</abbr> display with 
+        <b>ProMotion technology</b>.
+    </p>
+
+    <h3>Key Specifications</h3>
+    <pre>    Display     :   6.7" Super Retina XDR OLED
+    Processor   :   A20 Bionic
+    RAM         :   12 GB
+    Storage     :   256GB / 512GB / 1TB
+    Camera      :   108MP + 48MP + 12MP
+    Battery     :   5500 mAh
+    OS          :   iOS 20
+    </pre>
+
+    <h3>Pricing</h3>
+    <p>
+        <del>₹1,59,999</del> &nbsp;
+        <strong><ins>₹1,44,999</ins></strong>
+        <sup><small style="color: red;">10% OFF</small></sup>
+    </p>
+
+    <h3>Customer Review</h3>
+    <blockquote>
+        <q>Smooth performance and the best video recording on any smartphone.</q>
+        <br><small>— Priya S., <em>Verified Buyer</em> ⭐⭐⭐⭐⭐</small>
+    </blockquote>
+
+    <p>
+        <b>Pros:</b> <mark>Fastest processor</mark>, Best video, iOS ecosystem<br>
+        <b>Cons:</b> No USB-C accessories included, <small>No charger in box</small>
+    </p>
+
+    <hr>
+
+    <h2>📊 Quick Comparison</h2>
+    <pre>    ┌──────────────────┬──────────────────┬──────────────────┐
+    │  Feature         │  Galaxy S26      │  iPhone 18 Pro   │
+    ├──────────────────┼──────────────────┼──────────────────┤
+    │  Display         │  6.9" AMOLED     │  6.7" OLED       │
+    │  Processor       │  Snapdragon 8G5  │  A20 Bionic      │
+    │  RAM             │  16 GB           │  12 GB           │
+    │  Main Camera     │  200 MP          │  108 MP          │
+    │  Battery         │  6000 mAh        │  5500 mAh        │
+    │  Price           │  ₹1,29,999       │  ₹1,44,999       │
+    │  Rating          │  ⭐⭐⭐⭐½     │  ⭐⭐⭐⭐⭐    │
+    └──────────────────┴──────────────────┴──────────────────┘
+    </pre>
+
+    <h3>🏆 Verdict</h3>
+    <p>
+        <strong>Best Camera:</strong> <mark>Samsung Galaxy S26 Ultra</mark><br>
+        <strong>Best Performance:</strong> <mark>iPhone 18 Pro Max</mark><br>
+        <strong>Best Value:</strong> <mark>Samsung Galaxy S26 Ultra</mark>
+    </p>
+
+    <hr>
+
+    <h3>📝 Your Notes</h3>
+    <p contenteditable="true" title="Click to add your own notes!" style="border: 2px dashed #999; padding: 15px; min-height: 50px; background: #fffde7;">
+        Click here to type your phone comparison notes...
+    </p>
+
+    <hr>
+    <p><small>© 2026 TechCompare | <em>All prices are subject to change</em></small></p>
+
+    <script>
+        let index = {
+            samsung: 0,
+            iphone: 0
+        };
+
+        function moveSlide(step, type) {
+            let slides = document.getElementsByClassName(type);
+            index[type] += step;
+
+            if (index[type] >= slides.length) index[type] = 0;
+            if (index[type] < 0) index[type] = slides.length - 1;
+
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].classList.remove("active");
+            }
+
+            slides[index[type]].classList.add("active");
+        }
+    </script>
+
+</body>
+</html>
